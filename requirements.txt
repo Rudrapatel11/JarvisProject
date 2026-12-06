@@ -1,0 +1,16 @@
+instaloader
+pyttsx3==2.91
+requests
+SpeechRecognition
+opencv-python
+PyPDF2
+wikipedia
+pywhatkit
+pyjokes
+pyautogui
+pywikihow
+beautifulsoup4
+psutil
+speedtest-cli
+pyaudio
+pvporcupine
